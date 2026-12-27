@@ -34,7 +34,7 @@ jobs:
 
       - name: Build installer zip for X6525
         run: |
-          ./build.sh --device x6525 --installer-zip
+          ./build.sh --device a035m --installer-zip
 
       - name: Upload installer artifact
         uses: actions/upload-artifact@v4
